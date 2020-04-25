@@ -16,3 +16,4 @@ This extension does a one way sync of all the do not call lists present in CallH
 3. Navigate to the API key tab and click on generate API key.
 4. Save this API key to a safe place to be used later.
 5. [WIP - Create user interface for saving the API key]
+6. The extension should perform a daily task to update all contacts in CiviCRM with the do not call privacy option, based on if they are present in a do not call list on CallHub.
